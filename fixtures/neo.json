@@ -1,0 +1,5 @@
+{"near_earth_objects":{"2026-12-26":[
+{"id":"sample-1","name":"Synthetic Alpha","estimated_diameter":{"kilometers":{"estimated_diameter_min":0.05,"estimated_diameter_max":0.15}},"close_approach_data":[{"close_approach_date":"2026-12-26","orbiting_body":"Earth","relative_velocity":{"kilometers_per_second":"12"},"miss_distance":{"kilometers":"768800"}}]},
+{"id":"sample-2","name":"Synthetic Beta","estimated_diameter":{"kilometers":{"estimated_diameter_min":0.10,"estimated_diameter_max":0.20}},"close_approach_data":[{"close_approach_date":"2026-12-26","orbiting_body":"Earth","relative_velocity":{"kilometers_per_second":"20"},"miss_distance":{"kilometers":"1537600"}}]},
+{"id":"sample-3","name":"Invalid record","estimated_diameter":{"kilometers":{"estimated_diameter_min":0.1,"estimated_diameter_max":0.2}},"close_approach_data":[{"close_approach_date":"2026-12-26","orbiting_body":"Earth","relative_velocity":{"kilometers_per_second":"NaN"},"miss_distance":{"kilometers":"100"}}]}
+]}}
