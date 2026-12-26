@@ -55,3 +55,18 @@ Official references: [NASA Open APIs](https://api.nasa.gov/), [Fly Sprites conne
 ## Transparency
 
 Developed with AI assistance during Hack-mas 2026. Data source: NASA Open APIs (NeoWs). The archived live dataset is dated 2026-12-26; opening the static demo does not run a fresh query. See VERIFIED.md for the execution evidence. The source is provided for challenge review and reproducibility.
+
+## Version 2 — Adaptive Mission Control (same project)
+
+The version 2 browser coach is an enhancement of the same Hack-mas project. It reads the exported report locally, derives a larger challenge bank, lets the learner set a 5/10/15/20-minute limit, selects a bounded plan by focus and previous skill mastery, diagnoses common numeric misconceptions, offers another catalog example, and keeps the mastery profile in browser local storage. The interactive encounter explorer includes logarithmic and linear distance scales. Its angles are illustrative, not orbital positions.
+
+Generate the self-contained V2 interface locally from the verified original archived report:
+
+    python3 adaptive_mission.py --report live-report/report.json --out mission-demo.html
+    node qa.cjs
+
+Use an offline synthetic fixture without calling an API:
+
+    python3 adaptive_mission.py --fixture fixtures/neo.json --date 2026-12-26 --out fixture-demo.html
+
+The wrapper can also generate a fresh report using the same existing authorized Fly connector with --live and --date; this path reuses the original backend and was not re-run on Sprite for V2. The V2 browser layer makes no network calls for data, sends no learner answers to a server, and does not need a paid model. The archived NASA snapshot is from the original verified December 26 connector execution, not a new V2 deployment on a Sprite. V2 tests were run locally; the original six backend tests and original verified live connector execution remain documented in VERIFIED.md. A synthetic fixture labels itself as synthetic and makes no verification claim.
