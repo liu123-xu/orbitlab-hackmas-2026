@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-26",
+  "source": "LIVE · NASA NeoWs via Fly Sprites Custom API Connector",
+  "focus": "balanced",
+  "budget_minutes": 20,
+  "planned_minutes": 20,
+  "quality": {
+    "records": 5,
+    "accepted": 5,
+    "rejected": 0
+  },
+  "observations": [
+    {
+      "id": "3448069",
+      "name": "(2009 DT10)",
+      "speed_kms": 12.4440097803,
+      "distance_km": 29079939.618537597,
+      "lunar_distances": 75.6502071241873,
+      "diameter_min_m": 71.8712133,
+      "diameter_max_m": 160.7089186
+    },
+    {
+      "id": "3836963",
+      "name": "(2018 YV)",
+      "speed_kms": 11.3327379674,
+      "distance_km": 35246839.301807605,
+      "lunar_distances": 91.69313033768888,
+      "diameter_min_m": 88.4209093,
+      "diameter_max_m": 197.7151638
+    },
+    {
+      "id": "3652985",
+      "name": "(2013 UG1)",
+      "speed_kms": 20.4529265361,
+      "distance_km": 42285725.35702685,
+      "lunar_distances": 110.00448844179722,
+      "diameter_min_m": 80.6408277,
+      "diameter_max_m": 180.31837240000002
+    },
+    {
+      "id": "3757727",
+      "name": "(2016 QZ1)",
+      "speed_kms": 12.4978918555,
+      "distance_km": 43190177.96735626,
+      "lunar_distances": 112.357382849522,
+      "diameter_min_m": 73.2073989,
+      "diameter_max_m": 163.6967205
+    },
+    {
+      "id": "3738552",
+      "name": "(2015 YT)",
+      "speed_kms": 22.1980950892,
+      "distance_km": 68597377.9632273,
+      "lunar_distances": 178.45311644960276,
+      "diameter_min_m": 18.0532326,
+      "diameter_max_m": 40.3682552
+    }
+  ],
+  "cards": [
+    {
+      "id": "distance",
+      "topic": "Astronomical scale",
+      "minutes": 8,
+      "score": 13,
+      "question": "The smallest miss distance in this date's feed is 29,079,940 km ((2009 DT10)). Express it in mean Earth–Moon distances.",
+      "hint": "Use 384,400 km as one mean Earth–Moon distance.",
+      "answer": 75.6502071241873,
+      "unit": "LD",
+      "formula": "LD = miss distance / 384400 km",
+      "detail": "A scale comparison, not a risk assessment."
+    },
+    {
+      "id": "interval",
+      "topic": "Measurement uncertainty",
+      "minutes": 12,
+      "score": 16,
+      "question": "(2016 QZ1) diameter estimate spans 73.21–163.7 m. Calculate the interval half-width divided by its midpoint, in percent.",
+      "hint": "The half-width is (upper−lower)/2; midpoint is (upper+lower)/2.",
+      "answer": 38.1966011520524,
+      "unit": "%",
+      "formula": "relative half-width = 100 × (max−min)/(max+min)",
+      "detail": "This is a relative interval width, not a statistical confidence interval."
+    }
+  ],
+  "disclaimer": "Educational exercise. Data are NASA catalog estimates and approach predictions; these comparisons do not assess impact probability or provide observing directions."
+}
