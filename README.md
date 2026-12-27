@@ -1,3 +1,16 @@
+# OrbitLab V5 · Gravity Studio
+
+Use Python 3.10+ from the root of this repository or the extracted source archive.
+
+    python3 -B v5/build.py
+    python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
+
+Open http://127.0.0.1:8080/. For local smoke tests install Playwright and Chromium as described below, then run python3 -B v5/test.py. Set CHROME for a custom Chromium executable. The test uses touch events at 390×844 and a mouse at 1366×844. Screenshots stay in shots/. Only deploy dist/. The V5 build wraps the older builds, preserving their source files. Earlier test scripts target each earlier build.
+
+Drag the green arrow and release it to change the initial velocity. This is a dimensionless test particle moving in a fixed, softened gravitational field. The potential per unit mass is −1/√(r²+0.18²). Velocity Verlet uses a fixed step of 1/240. The dotted preview uses the same integrator. The camera pulls back on large excursions. The planet, rings and paths are fictional. No physical surface, collision logic, real orbital parameters or position data are used in this simulation.
+
+NASA scale uses only estimated diameters from five entries in the archived 2026-12-26 NeoWs report obtained via Fly Sprite. The shaded textures are illustrative. Drag to rotate, pinch or scroll for magnification, tap to toggle diameter limits. Spherical volume ratios use the cube of the diameter ratio. Both halves share the same scale, with clipping when zoomed. No new Sprite or API call. Feedback comes from local rules. Lab notes link to the earlier observatory, coach, echo simulation, original connector evidence and complete source.
+
 # OrbitLab V4 · Orbital Observatory
 
 Build from the repository root using Python 3.10+ and serve the result on one origin.
