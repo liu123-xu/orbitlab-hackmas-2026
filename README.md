@@ -1,3 +1,14 @@
+# OrbitLab V4 · Orbital Observatory
+
+Build from the repository root using Python 3.10+ and serve the result on one origin.
+
+    python3 -B v4/build.py
+    python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
+
+Open http://127.0.0.1:8080/ and select any sample. The chart, silhouettes and atmospheric lighting are original procedural illustrations. Positions and apparent sizes are fictional. Only catalog values come from the original archived Fly Sprite / NASA NeoWs run. No new live query, orbit calculation, object tracking or hazard estimate. Constant-speed motion is a simplified comparison. Diameter bands are estimates, not probability distributions. The station keeps its own recent history on the device, separate from coach mastery. Study plan opens the English V3 coach. Echo Hunter and the observatory offer English and Chinese.
+
+Run the Python and Node checks below. With Playwright and Chromium installed run python3 -B v4/verify.py after the V4 build. The ZIP includes both versions. The V3 commands below rebuild the previous standalone experience, so run the V4 build last before publishing. Deploy dist/ only.
+
 # OrbitLab V3 RC2 · Echo Hunter
 
 From the repository root or extracted source ZIP, use Python 3.10+ and run
