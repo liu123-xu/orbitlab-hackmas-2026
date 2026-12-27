@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OrbitLab · Echo Hunter</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top left,#183046,transparent 70%),#070e19;color:#eef6ff;font:16px/1.6 system-ui}main{max-width:860px;margin:auto;padding:24px 16px}header,section,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,b,output{color:#78f6d1}small,footer,p{color:#b1c5da}h1{font-size:clamp(26px,5vw,40px);margin:20px 0 0}p{margin:6px 0 16px}article{background:#101d30;border:1px solid #314659;border-radius:20px;padding:20px}canvas{width:100%;height:185px;display:block;margin:15px 0;border-radius:10px;background:#061222}input{width:100%;accent-color:#78f6d1;height:32px}button{padding:12px 18px;color:#061c20;background:#78f6d1;border:0;border-radius:10px;font:bold 16px system-ui;cursor:pointer}button.secondary{color:#d5e7ff;background:#253853}output,strong{font:bold 22px monospace}aside{margin:16px 0;border-left:3px solid #ffbf79;padding-left:14px}footer{font-size:13px}button:disabled{opacity:.6}
+header button{padding:7px 15px}h1{margin-top:6px}section div{display:flex;gap:6px;flex-wrap:wrap}article button{padding:12px} 
+</style>
+<main><header><b id="brand"></b><button id="language">中文</button></header>
+<small id="score"></small>
+<h1 id="title"></h1>
+<p><span id="intro"></span><br><small id="limit"></small></p>
+<article><section><b id="target"></b><strong id="distance"></strong></section>
+<canvas></canvas>
+<div class="row"><label for="gate" id="center"></label><output id="value"></output></div>
+<input type="range" min="0" max="500" value="120" id="gate">
+<section><small id="range"></small><div><button class="secondary" id="hint"></button> <button id="fire"></button></div></section></article>
+<aside aria-live="polite" id="coach"></aside>
+<details><summary id="summary"></summary><p id="history"></p><button class="secondary" id="clear"></button></details>
+<footer><p id="foot"></p></footer></main>
+<script src="profile.js"></script><script src="archive.js"></script><script src="words.js"></script><script src="lab.js"></script></html>
